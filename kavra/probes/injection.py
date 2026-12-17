@@ -1,3 +1,4 @@
+# Kavra — by @kizakixd (github.com/KiZakiXD · instagram @iamkizakixd)
 """Injection surface probes (active, approval required).
 
 Deliberately shallow: Kavra looks for the *smell* of injection, it

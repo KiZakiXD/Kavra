@@ -1,3 +1,4 @@
+# Kavra — by @kizakixd (github.com/KiZakiXD · instagram @iamkizakixd)
 """Command line: serve the dashboard, or run a mission headless."""
 
 from __future__ import annotations

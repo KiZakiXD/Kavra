@@ -1,3 +1,4 @@
+# Kavra — by @kizakixd (github.com/KiZakiXD · instagram @iamkizakixd)
 """Domain posture probe: DNS records via DNS-over-HTTPS.
 
 Checks the mail-authentication trio (SPF, DMARC) and CAA, and

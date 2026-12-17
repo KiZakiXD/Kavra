@@ -1,3 +1,4 @@
+# Kavra — by @kizakixd (github.com/KiZakiXD · instagram @iamkizakixd)
 """SQLite store: missions, route tasks, findings, and the ledger.
 
 The ledger is append-only. Every decision the crew makes — plan,

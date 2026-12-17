@@ -1,3 +1,4 @@
+/* Kavra — by @kizakixd (github.com/KiZakiXD · instagram @iamkizakixd) */
 const $ = (s) => document.querySelector(s);
 let current = null;
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g,

@@ -1,3 +1,4 @@
+# Kavra — by @kizakixd (github.com/KiZakiXD · instagram @iamkizakixd)
 """Operator: runs the route, one task at a time, inside the guardrails.
 
 Guardrails enforced here, in order: scope check on the target before

@@ -1,3 +1,4 @@
+# Kavra — by @kizakixd (github.com/KiZakiXD · instagram @iamkizakixd)
 """Web baseline + exposure probes.
 
 Everything here is a plain GET against an in-scope URL. The exposure

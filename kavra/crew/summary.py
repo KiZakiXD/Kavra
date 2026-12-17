@@ -1,3 +1,4 @@
+# Kavra — by @kizakixd (github.com/KiZakiXD · instagram @iamkizakixd)
 """Mission summary: heuristic by default, LLM when configured.
 
 Set KAVRA_LLM_BASE_URL, KAVRA_LLM_API_KEY and KAVRA_LLM_MODEL to any

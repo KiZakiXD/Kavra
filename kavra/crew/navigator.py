@@ -1,3 +1,4 @@
+# Kavra — by @kizakixd (github.com/KiZakiXD · instagram @iamkizakixd)
 """Navigator: turns a mission into a route of check tasks.
 
 The route is a coverage checklist, not a free-form plan: every

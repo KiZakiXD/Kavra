@@ -1,3 +1,4 @@
+# Kavra — by @kizakixd (github.com/KiZakiXD · instagram @iamkizakixd)
 """Markdown report export: summary, findings with evidence, ledger."""
 
 from __future__ import annotations

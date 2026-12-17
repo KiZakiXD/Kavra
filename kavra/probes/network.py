@@ -1,3 +1,4 @@
+# Kavra — by @kizakixd (github.com/KiZakiXD · instagram @iamkizakixd)
 """DNS and TLS probes (read-only, no packets beyond a handshake)."""
 
 from __future__ import annotations

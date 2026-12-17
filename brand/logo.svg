@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="560" height="160" viewBox="0 0 560 160">
   <rect width="560" height="160" rx="24" fill="#0c0d10"/>
-  <rect x="36" y="36" width="88" height="88" rx="20" fill="#ffffff"/>
-  <text x="80" y="102" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="800" fill="#0c0d10" text-anchor="middle">K</text>
-  <text x="148" y="88" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="800" fill="#ffffff">Kavra</text>
-  <text x="150" y="118" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="4" fill="#9aa3b2">SECURITY CHECKS</text>
+  <rect x="146" y="36" width="88" height="88" rx="20" fill="#ffffff"/>
+  <text x="190" y="102" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="800" fill="#0c0d10" text-anchor="middle">K</text>
+  <text x="258" y="88" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="800" fill="#ffffff">Kavra</text>
+  <text x="260" y="118" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="4" fill="#9aa3b2">SECURITY CHECKS</text>
 </svg>

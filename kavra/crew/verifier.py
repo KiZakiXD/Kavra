@@ -1,3 +1,4 @@
+# Kavra — by @kizakixd (github.com/KiZakiXD · instagram @iamkizakixd)
 """Verifier: re-runs the check behind a finding and stamps a verdict.
 
 A finding is ``confirmed`` when the same check still fires,

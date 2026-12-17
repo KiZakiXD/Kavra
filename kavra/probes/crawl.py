@@ -1,3 +1,4 @@
+# Kavra — by @kizakixd (github.com/KiZakiXD · instagram @iamkizakixd)
 """Surface inventory: same-host links, forms, robots, mixed content.
 
 One GET of the landing page plus robots.txt. Everything learned

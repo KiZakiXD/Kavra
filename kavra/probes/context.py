@@ -1,3 +1,4 @@
+# Kavra — by @kizakixd (github.com/KiZakiXD · instagram @iamkizakixd)
 """Shared probe context: budget, pacing, and the guarded fetcher."""
 
 from __future__ import annotations

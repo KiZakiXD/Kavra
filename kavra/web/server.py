@@ -1,3 +1,4 @@
+# Kavra — by @kizakixd (github.com/KiZakiXD · instagram @iamkizakixd)
 """Dashboard server: stdlib HTTP, JSON API, static UI.
 
 Binds to localhost by default. If you expose it, set KAVRA_TOKEN —
@@ -122,6 +123,7 @@ def make_handler(store: Store):
 
 def serve(store: Store, host: str = "127.0.0.1", port: int = 8917) -> None:
     server = ThreadingHTTPServer((host, port), make_handler(store))
+    print("Kavra — by @kizakixd (github.com/KiZakiXD · instagram @iamkizakixd)")
     print(f"Kavra dashboard: http://{host}:{port}")
     try:
         server.serve_forever()
