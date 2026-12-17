@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kavra</title>
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<header>
+  <div class="brand"><span class="mark">K</span> Kavra</div>
+  <p>Authorized security checks, with a paper trail.</p>
+</header>
+<main>
+  <section class="card">
+    <h2>New mission</h2>
+    <form id="create">
+      <label>Target URL <input name="target" placeholder="https://app.example.com" required></label>
+      <label>Scope hosts (comma separated, blank = target host)
+        <input name="scope" placeholder="app.example.com, *.example.com"></label>
+      <label class="check"><input type="checkbox" name="active">
+        I own this target / have written permission for active checks</label>
+      <label class="check"><input type="checkbox" name="private">
+        Lab target (allow private addresses)</label>
+      <button type="submit">Create mission</button>
+    </form>
+  </section>
+  <section class="card">
+    <h2>Missions</h2>
+    <ul id="missions"></ul>
+  </section>
+  <section class="card" id="detail" hidden>
+    <h2 id="detail-title"></h2>
+    <p id="summary"></p>
+    <div class="row">
+      <button id="run">Run route</button>
+      <a id="report" href="#" download>Download report (.md)</a>
+    </div>
+    <h3>Route</h3>
+    <ul id="tasks"></ul>
+    <h3>Findings</h3>
+    <ul id="findings"></ul>
+    <h3>Ledger</h3>
+    <ul id="ledger" class="ledger"></ul>
+  </section>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>
