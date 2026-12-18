@@ -254,3 +254,11 @@ python3 -m pytest -q
 ## License / Lisensi / 许可证
 
 MIT. Only test targets you own or have written permission to test.
+
+---
+
+**Maintained by [@kizakixd](https://github.com/KiZakiXD)**
+
+[GitHub](https://github.com/KiZakiXD) ·
+[Instagram](https://instagram.com/iamkizakixd) ·
+[Telegram](https://t.me/kizakixd)

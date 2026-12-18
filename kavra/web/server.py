@@ -123,7 +123,7 @@ def make_handler(store: Store):
 
 def serve(store: Store, host: str = "127.0.0.1", port: int = 8917) -> None:
     server = ThreadingHTTPServer((host, port), make_handler(store))
-    print("Kavra — by @kizakixd (github.com/KiZakiXD · instagram @iamkizakixd)")
+    print("Kavra — maintained by @kizakixd")
     print(f"Kavra dashboard: http://{host}:{port}")
     try:
         server.serve_forever()
